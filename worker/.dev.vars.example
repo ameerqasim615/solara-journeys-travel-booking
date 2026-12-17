@@ -1,2 +1,2 @@
 # Copy to worker/.dev.vars for local secrets (never commit the real file)
-JWT_SECRET=dev-only-change-me-in-production
+JWT_SECRET=replace-with-a-long-random-local-dev-secret

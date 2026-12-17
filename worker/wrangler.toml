@@ -1,0 +1,14 @@
+name = "solara-api"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "solara-db"
+database_id = "dbd0e2fa-53e6-4a93-8028-8b871f73159e"
+migrations_dir = "../migrations"
+
+[vars]
+# JWT_SECRET is a Worker secret in production (wrangler secret put JWT_SECRET).
+# Local dev: copy .dev.vars.example to .dev.vars.
